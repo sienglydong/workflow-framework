@@ -1,0 +1,16 @@
+# LangChain lesson (langchain/)
+langchain
+langchain-core
+langchain-openai
+
+# LangGraph lesson (langgraph/)
+langgraph
+
+# LlamaIndex lesson (llamaindex/)
+llama-index-core
+llama-index-llms-openai-like
+llama-index-embeddings-openai-like
+llama-index-readers-file
+
+# Shared
+pydantic
